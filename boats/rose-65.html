@@ -1079,7 +1079,8 @@
     .yp-season-price { color: var(--navy); font-size: 20px; font-weight: 800; letter-spacing: -.02em; white-space: nowrap; font-variant-numeric: tabular-nums; }
     .yp-season.is-peak .yp-season-name { color: var(--teal); }
     .yp-rate-table { width: 100%; margin-top: 16px; border-collapse: collapse; font-size: 15px; }
-    .yp-rate-table th, .yp-rate-table td { padding: 12px 0 12px 12px; border-bottom: 1px solid var(--line); text-align: right; font-variant-numeric: tabular-nums; }
+    
+    .yp-rate-table th, .yp-rate-table td { padding: 12px 8px; border-bottom: 1px solid var(--line); text-align: center; font-variant-numeric: tabular-nums; }
     .yp-rate-table th:first-child { padding-left: 0; text-align: left; }
     .yp-rate-table thead th { color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; border-bottom: 2px solid var(--navy); }
     .yp-rate-table tbody th, .yp-rate-table td { color: var(--navy); font-weight: 700; }
@@ -1105,6 +1106,8 @@
       .yp-rate-table td::before { content: attr(data-label); color: var(--muted); font-weight: 500; }
     }
     @media (min-width: 600px) {
+      .yp-rate-table td { white-space: nowrap; }
+      .yp-rate-table thead th { text-wrap: balance; }
       .yp-seasons { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
       .yp-season { gap: 6px; padding: 18px 20px; }
       .yp-season-price { font-size: 22px; }
