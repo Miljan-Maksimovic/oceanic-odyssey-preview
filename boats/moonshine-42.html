@@ -1099,11 +1099,20 @@
     .is-in .yp-mark path { fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
     .is-out .yp-mark circle { fill: none; stroke: #9aa8ae; stroke-width: 1.3; }
     .is-out .yp-mark path { stroke: #9aa8ae; stroke-width: 1.5; stroke-linecap: round; }
+    
     @media (max-width: 599px) {
-      .yp-rate-table thead { display: none; }
-      .yp-rate-table tr { display: block; padding: 10px 0; border-bottom: 1px solid var(--line); }
-      .yp-rate-table th, .yp-rate-table td { display: flex; justify-content: space-between; padding: 4px 0; border: 0; text-align: left; }
-      .yp-rate-table td::before { content: attr(data-label); color: var(--muted); font-weight: 500; }
+      .yp-rate-table { table-layout: fixed; font-size: 14px; }
+      .yp-rate-table th, .yp-rate-table td { padding: 11px 1px; line-height: 1.35; vertical-align: middle; }
+      .yp-rate-table thead th { width: 24%; font-size: min(10.5px, 2.9vw); letter-spacing: .02em; vertical-align: bottom; text-wrap: balance; }
+      .yp-rate-table thead th:first-child { width: 28%; }
+      .yp-rate-table th:first-child { padding-right: 6px; overflow-wrap: break-word; }
+      .yp-rate-table tbody th { font-size: min(13.5px, 3.6vw); }
+      .yp-rate-table .yp-num { display: block; white-space: nowrap; font-size: min(14px, 3.6vw); }
+      .yp-rate-table .yp-cur { display: block; color: var(--muted); font-size: 10.5px; font-weight: 700; letter-spacing: .04em; }
+      .yp-rate-table.is-single thead th { width: 38%; }
+      .yp-rate-table.is-single thead th:first-child { width: 62%; }
+      .yp-rate-table.is-single .yp-num, .yp-rate-table.is-single .yp-cur { display: inline; color: inherit; font-size: inherit; letter-spacing: normal; }
+      .yp-rate-table.is-single td { white-space: nowrap; }
     }
     @media (min-width: 600px) {
       .yp-rate-table td { white-space: nowrap; }
@@ -1189,7 +1198,7 @@
     <section class="yp-hero" aria-labelledby="yacht-name">
       <div class="yp-hero-inner yp-wrap">
         <figure class="yp-hero-photo">
-          <a class="yp-shot" href="../assets/cards/moonshine-42.webp"><img src="../assets/cards/moonshine-42.jpg" srcset="../assets/cards/moonshine-42-480.webp 480w, ../assets/cards/moonshine-42-800.webp 800w" sizes="(min-width: 900px) 33vw, 100vw" alt="Moonshine 42 under sail on deep blue water, a turquoise spinnaker full." width="960" height="576" fetchpriority="high" decoding="async"><span class="yp-shot-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2.2l1.1-1.6c.2-.3.5-.4.8-.4h4.8c.3 0 .6.1.8.4L16.3 7h2.2A1.5 1.5 0 0 1 20 8.5v8A1.5 1.5 0 0 1 18.5 18h-13A1.5 1.5 0 0 1 4 16.5v-8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12.5" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>5 photos</span></span></a>
+          <a class="yp-shot" href="../assets/cards/moonshine-42.webp"><img src="../assets/cards/moonshine-42.jpg" srcset="../assets/cards/moonshine-42-480.webp 480w, ../assets/cards/moonshine-42-800.webp 800w" sizes="(min-width: 900px) 33vw, 100vw" alt="Moonshine 42 under sail on deep blue water, a turquoise spinnaker full." width="960" height="576" fetchpriority="high" decoding="async"><span class="yp-shot-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2.2l1.1-1.6c.2-.3.5-.4.8-.4h4.8c.3 0 .6.1.8.4L16.3 7h2.2A1.5 1.5 0 0 1 20 8.5v8A1.5 1.5 0 0 1 18.5 18h-13A1.5 1.5 0 0 1 4 16.5v-8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12.5" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>4 photos</span></span></a>
         </figure>
         <div class="yp-hero-copy">
           <p class="yp-kicker">Private catamaran charter, Phuket</p>
@@ -1218,7 +1227,6 @@
         <p class="yp-description">Moonshine 42 is a 42 ft sailing catamaran built in 2022, with room for up to 12 guests on a day charter and 6 overnight in 3 cabins. Her wide deck and open saloon give a group space to sit, swim and watch the islands pass under sail.</p>
 
         <div class="yp-gallery">
-          <figure><a class="yp-shot" href="../assets/boats/moonshine-42/a1-amy-deck.webp"><img src="../assets/boats/moonshine-42/a1-amy-deck.jpg" srcset="../assets/boats/moonshine-42/a1-amy-deck.webp 360w" sizes="(min-width: 600px) 50vw, 86vw" alt="Two guests on the stern steps of Moonshine 42 over turquoise water." width="360" height="269" loading="lazy" decoding="async"></a></figure>
           <figure><a class="yp-shot" href="../assets/boats/moonshine-42/a2-amy-saloon-table.webp"><img src="../assets/boats/moonshine-42/a2-amy-saloon-table.jpg" srcset="../assets/boats/moonshine-42/a2-amy-saloon-table-480.webp 480w" sizes="(min-width: 600px) 50vw, 86vw" alt="The saloon table and cushioned seats, windows all round." width="598" height="433" loading="lazy" decoding="async"></a></figure>
           <figure><a class="yp-shot" href="../assets/boats/moonshine-42/a3-amy-saloon-galley.webp"><img src="../assets/boats/moonshine-42/a3-amy-saloon-galley.jpg" srcset="../assets/boats/moonshine-42/a3-amy-saloon-galley.webp 400w" sizes="(min-width: 600px) 50vw, 86vw" alt="The saloon and galley, with a wraparound sofa." width="400" height="294" loading="lazy" decoding="async"></a></figure>
           <figure><a class="yp-shot" href="../assets/boats/moonshine-42/amy-04-cabin.webp"><img src="../assets/boats/moonshine-42/amy-04-cabin.jpg" srcset="../assets/boats/moonshine-42/amy-04-cabin.webp 448w" sizes="(min-width: 600px) 50vw, 86vw" alt="A double cabin with a skylight and side windows." width="448" height="584" loading="lazy" decoding="async"></a></figure>
@@ -1230,9 +1238,9 @@
           <table class="yp-rate-table">
             <thead><tr><th scope="col">Route</th><th scope="col">May to Oct</th><th scope="col">Nov to Apr</th><th scope="col">Peak, 10 Dec to 10 Jan</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Racha Yai Island</th><td data-label="May to Oct">65,000 THB</td><td data-label="Nov to Apr">75,000 THB</td><td data-label="Peak, 10 Dec to 10 Jan">88,000 THB</td></tr>
-              <tr><th scope="row">Maiton Island</th><td data-label="May to Oct">65,000 THB</td><td data-label="Nov to Apr">75,000 THB</td><td data-label="Peak, 10 Dec to 10 Jan">88,000 THB</td></tr>
-              <tr><th scope="row">Coral Island</th><td data-label="May to Oct">65,000 THB</td><td data-label="Nov to Apr">75,000 THB</td><td data-label="Peak, 10 Dec to 10 Jan">88,000 THB</td></tr>
+              <tr><th scope="row">Racha Yai Island</th><td data-label="May to Oct"><span class="yp-num">65,000</span> <span class="yp-cur">THB</span></td><td data-label="Nov to Apr"><span class="yp-num">75,000</span> <span class="yp-cur">THB</span></td><td data-label="Peak, 10 Dec to 10 Jan"><span class="yp-num">88,000</span> <span class="yp-cur">THB</span></td></tr>
+              <tr><th scope="row">Maiton Island</th><td data-label="May to Oct"><span class="yp-num">65,000</span> <span class="yp-cur">THB</span></td><td data-label="Nov to Apr"><span class="yp-num">75,000</span> <span class="yp-cur">THB</span></td><td data-label="Peak, 10 Dec to 10 Jan"><span class="yp-num">88,000</span> <span class="yp-cur">THB</span></td></tr>
+              <tr><th scope="row">Coral Island</th><td data-label="May to Oct"><span class="yp-num">65,000</span> <span class="yp-cur">THB</span></td><td data-label="Nov to Apr"><span class="yp-num">75,000</span> <span class="yp-cur">THB</span></td><td data-label="Peak, 10 Dec to 10 Jan"><span class="yp-num">88,000</span> <span class="yp-cur">THB</span></td></tr>
             </tbody>
           </table>
           <ul class="yp-price-notes">
